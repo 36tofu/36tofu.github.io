@@ -7,7 +7,7 @@
  *   3. put its photos in originals/<id>/ and run: python tools/build_photos.py
  */
 window.SITE = {
-  name: "Your Name",
+  name: "Christopher Chen",
   tagline: "Photography",
   galleries: [
     { id: "automotive", title: "Automotive" },

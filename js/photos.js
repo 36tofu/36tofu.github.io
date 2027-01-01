@@ -20,5 +20,11 @@ window.PHOTOS = [
   { file: "DSCF0778.jpg", gallery: "travel", title: "", tags: [], cover: true },
   { file: "E3604709.jpg", gallery: "travel", title: "", tags: [] },
   { file: "E3605099.jpg", gallery: "travel", title: "", tags: [] },
+  { file: "E3602291.jpg", gallery: "automotive", title: "", tags: [] },
+  { file: "E3604395.jpg", gallery: "automotive", title: "", tags: [] },
+  { file: "DSC01365.jpg", gallery: "wedding", title: "", tags: [] },
+  { file: "DSC01675.jpg", gallery: "wedding", title: "", tags: [] },
+  { file: "DSC05467.jpg", gallery: "wedding", title: "", tags: [] },
+  { file: "E3605732.jpg", gallery: "wedding", title: "", tags: [] },
   // new photos are added above this line
 ];
