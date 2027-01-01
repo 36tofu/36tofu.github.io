@@ -1,0 +1,6 @@
+# Full-size originals stay on your computer; only the resized copies in images/ are published.
+originals/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
