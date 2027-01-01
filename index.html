@@ -3,26 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Photography Portfolio</title>
-  <meta name="description" content="Photography portfolio">
+  <title>Photography</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header">
-    <h1 class="site-title">Your Name</h1>
-    <p class="site-tagline">Photography</p>
-    <nav class="filters" id="filters" aria-label="Filter photos"></nav>
-  </header>
+<body data-page="home">
+  <!-- Header, menu, photos and footer are filled in by js/app.js.
+       Edit your name and galleries in js/site.js, and photos in js/photos.js. -->
+  <header class="site-header" id="site-header"></header>
+  <main id="main"></main>
+  <footer class="site-footer" id="site-footer"></footer>
 
-  <main>
-    <div class="grid" id="grid" aria-live="polite"></div>
-  </main>
-
-  <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
-  </footer>
-
-  <!-- Lightbox -->
+  <!-- Full-screen photo viewer -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
     <button class="lb-btn lb-close" id="lb-close" aria-label="Close">&times;</button>
     <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">&#8249;</button>
@@ -33,9 +24,10 @@
     <button class="lb-btn lb-next" id="lb-next" aria-label="Next photo">&#8250;</button>
   </div>
 
-  <!-- Performance panel, shown only when the URL has ?perf -->
+  <!-- Load-time panel, shown only when the URL ends in ?perf -->
   <aside class="perf" id="perf" hidden></aside>
 
+  <script src="js/site.js"></script>
   <script src="js/photo-sizes.js"></script>
   <script src="js/photos.js"></script>
   <script src="js/app.js"></script>
